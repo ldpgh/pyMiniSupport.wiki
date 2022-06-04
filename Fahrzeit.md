@@ -1,5 +1,5 @@
 * Dresden (5. Juni)
-  * Transporter abholen: 9:30 Uhr (gebucht)
+  * Transporter abholen: 9:30 Uhr (Buchungsbeginn)
   * Abfahrt: 23:00 Uhr (geplant)
 
 495km, 5:03h
