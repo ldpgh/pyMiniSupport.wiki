@@ -1,42 +1,37 @@
-* Dresden
+* Dresden (5. Juni)
   * Transporter abholen: 9:30 Uhr (gebucht)
   * Abfahrt: 23:00 Uhr (geplant)
 
 495km, 5:03h
 
-* Pfungstadt
+* Pfungstadt (6. Juni)
   * Ankunft: 08:00 Uhr (geplant)
   * Abfahrt: 08:30 Uhr (geplant)
 
 151km, 1:42h
 
-Neuwied
-9:55 Uhr
-10:15 Uhr
+* Neuwied
+  * 10:55 Uhr
+  * 11:15 Uhr
 
 151km, 1:42h
 
-Bergisch-Gladbach
-12:00 Uhr
-12:25 Uhr
+* Bergisch-Gladbach
+  * 13:00 Uhr
+  * 13:25 Uhr
 
 93km, 1:03h
 
-Würselen
-13:30 Uhr
-14:30
-
+* Würselen
+  * 14:30 Uhr
+  * 15:30
 
 117km, 1:23h
 
-
-Essen
-16:00
-17:00
-
+* Essen
+  * 17:00
+  * 18:00
 
 552km, 5:46h
 
-
-01000 Dresden ... 23:00
-
+* Dresden ... 24:00
