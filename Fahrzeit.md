@@ -8,17 +8,17 @@
   * Ankunft: 08:00 Uhr (geplant)
   * Abfahrt: 08:30 Uhr (geplant)
 
-141km, 1:3h
+141km, 1:31h
 
 * Neuwied
-  * Ankunft: 10:25 Uhr (geplant)
-  *  Abfahrt: 10:50 Uhr (geplant)
+  * Ankunft: 10:15 Uhr (geplant)
+  * Abfahrt: 10:40 Uhr (geplant)
 
-86km, 1:13h
+86km, 1:13h+0:45h
 
 * Bergisch-Gladbach
-  * Ankunft: 12:50 Uhr (geplant)
-  * Abfahrt: 13:15 Uhr (geplant)
+  * Ankunft: 12:40 Uhr (geplant)
+  * Abfahrt: 13:00 Uhr (geplant)
 
 92km, 1:10h
 
