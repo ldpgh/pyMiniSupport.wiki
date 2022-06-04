@@ -8,19 +8,19 @@
   * Ankunft: 08:00 Uhr (geplant)
   * Abfahrt: 08:30 Uhr (geplant)
 
-142km, 1:40h
+141km, 1:3h
 
 * Neuwied
   * Ankunft: 10:25 Uhr (geplant)
   *  Abfahrt: 10:50 Uhr (geplant)
 
-151km, 1:42h
+86km, 1:13h
 
 * Bergisch-Gladbach
   * Ankunft: 12:50 Uhr (geplant)
   * Abfahrt: 13:15 Uhr (geplant)
 
-93km, 1:03h
+92km, 1:10h
 
 * Würselen
   * Ankunft: 14:30 Uhr (geplant)
