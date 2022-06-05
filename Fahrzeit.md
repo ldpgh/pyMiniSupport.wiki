@@ -1,5 +1,5 @@
 * Dresden (5. Juni)
-  * Transporter abholen: 9:30 Uhr (Buchungsbeginn)
+  * Transporter abholen: 9:30 Uhr ... ist abgeholt, Ford Transit Custom klein, rot, L-TA****
   * Abfahrt: 23:00 Uhr (geplant)
 
 495km, 5:03h
