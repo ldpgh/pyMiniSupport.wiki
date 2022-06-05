@@ -5,9 +5,9 @@
 
 495km, 5:03h
 
-* Pfungstadt (6. Juni)
-  * Ankunft: 08:00 Uhr (geplant)
-  * Abfahrt: 08:30 Uhr (geplant)
+* Pfungstadt (5. Juni ... 1Tag eher)
+  * Ankunft: 20:00 Uhr
+  * Abfahrt: 6.5. / 08:00 Uhr (geplant)
 
 141km, 1:31h
 
