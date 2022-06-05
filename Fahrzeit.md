@@ -1,6 +1,7 @@
 * Dresden (5. Juni)
   * Transporter abholen: 9:30 Uhr ... ist abgeholt, Ford Transit Custom klein, rot, L-TA****, Bilder: [Auto](https://images.app.goo.gl/qmqUGm7uUJXCQVab6), [Autobeschriftung](https://www.teilauto.net/carsharing/neuigkeiten/beitrag/richtig-transporterfahren)
-  * Abfahrt: 23:00 Uhr (geplant)
+  * Abfahrt: 15:30 Uhr abgefahren
+  * 12345643100
 
 495km, 5:03h
 
