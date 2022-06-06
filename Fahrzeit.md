@@ -18,8 +18,10 @@
 86km, 1:13h+0:45h
 
 * Bergisch-Gladbach
-  * Ankunft: 12:40 Uhr (geplant)
-  * Abfahrt: 13:00 Uhr (geplant)
+  * Ankunft: 11:10 Uhr
+  * Abfahrt: 11:30 Uhr ...
+
+11:50 ... SchokoCroissant+Kaffee ... bks 12:00
 
 92km, 1:10h
 
