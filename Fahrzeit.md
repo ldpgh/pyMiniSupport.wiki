@@ -21,7 +21,7 @@
   * Ankunft: 11:10 Uhr
   * Abfahrt: 11:30 Uhr ...
 
-11:50 ... SchokoCroissant+Kaffee ... bis 12:00
+11:50 ... SchokoCroissant+Kaffee ... bis 12:10
 
 92km, 1:10h
 
@@ -33,7 +33,14 @@
 
 * Essen
   * Ankunft: neu 16:00 .... 17:00 Uhr (geplant)
-  * Abfahrt: 18:00 Uhr (geplant)
+  * Abfahrt: 17:00 Uhr (geplant)
+
+44km, 0:41h
+
+* Neuss
+  * Ankunft: 18:00 (geplant)
+  * Abfahrt: 19:00 (geplant)
+
 
 552km, 5:46h
 
