@@ -21,18 +21,18 @@
   * Ankunft: 11:10 Uhr
   * Abfahrt: 11:30 Uhr ...
 
-11:50 ... SchokoCroissant+Kaffee ... bks 12:00
+11:50 ... SchokoCroissant+Kaffee ... bis 12:00
 
 92km, 1:10h
 
 * Würselen
-  * Ankunft: 14:30 Uhr (geplant)
-  * Abfahrt: 15:30 Uhr (geplant)
+  * Ankunft: neu 13:30  statt ... 14:30 Uhr (geplant)
+  * Abfahrt: 14:30 Uhr (geplant)
 
 117km, 1:23h
 
 * Essen
-  * Ankunft: 17:00 Uhr (geplant)
+  * Ankunft: neu 16:00 .... 17:00 Uhr (geplant)
   * Abfahrt: 18:00 Uhr (geplant)
 
 552km, 5:46h
