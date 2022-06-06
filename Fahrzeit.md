@@ -26,8 +26,8 @@
 92km, 1:10h
 
 * Würselen
-  * Ankunft: neu 13:30  statt ... 14:30 Uhr (geplant)
-  * Abfahrt: 14:30 Uhr (geplant)
+  * Ankunft: 13:30 Uhr
+  * Abfahrt: 14:30 Uhr
 
 117km, 1:23h
 
