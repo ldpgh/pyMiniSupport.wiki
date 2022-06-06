@@ -7,7 +7,7 @@
 
 * Pfungstadt (5. Juni ... 1Tag eher)
   * Ankunft: 20:00 Uhr ... alles eingeladen
-  * Abfahrt: 6.5. / 08:00 Uhr (geplant)
+  * Abfahrt: 6.5. / 07:25 Uhr losgefahren
 
 141km, 1:31h
 
