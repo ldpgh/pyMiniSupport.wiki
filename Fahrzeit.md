@@ -12,8 +12,8 @@
 141km, 1:31h
 
 * Neuwied
-  * Ankunft: 10:15 Uhr (geplant)
-  * Abfahrt: 10:40 Uhr (geplant)
+  * Ankunft: 09:15 Uhr
+  * Abfahrt: 09:40 Uhr... 1h eher als geplant
 
 86km, 1:13h+0:45h
 
